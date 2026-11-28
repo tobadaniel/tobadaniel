@@ -1,5 +1,5 @@
 # Look, you found Oluwatoba Daniel ◆
-<video src="assets/oluwatoba-identity.mp4" controls width="100%"></video>
+[![OLUWATOBA — identity in motion](assets/oluwatoba-identity-poster.png)](https://github.com/tobadaniel/tobadaniel/blob/main/assets/oluwatoba-identity.mp4)
 
 **AI Software Engineer · Data Analyst · Motion Designer · Security Researcher · Open Source Contributor** · MSc Data and Information Science (in progress), University of Ibadan · Lagos, Nigeria
 
