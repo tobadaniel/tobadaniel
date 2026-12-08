@@ -1,5 +1,6 @@
 # Look, you found Oluwatoba Daniel ◆
-[![OLUWATOBA — identity in motion](assets/oluwatoba-identity-poster.png)](https://github.com/tobadaniel/tobadaniel/blob/main/assets/oluwatoba-identity.mp4)
+
+<video src="assets/oluwatoba-identity.mp4" controls width="100%"></video>
 
 **AI Software Engineer · Data Analyst · Motion Designer · Security Researcher · Open Source Contributor** · MSc Data and Information Science (in progress), University of Ibadan · Lagos, Nigeria
 
@@ -40,6 +41,8 @@ I build software: web apps, AI agents and data tools. I care about products that
 
 - **Hermes Agent (Nous Research):** two plugins published in the Hermes Marketplace, Lingua and [Pinocchio](https://github.com/tobadaniel/Pinocchio), a plugin that catches agents making claims they cannot back.
 - **Mozilla Otari:** diagnosed and fixed an allow-list bug that rejected model picker catalog IDs (issue #3069); fix verified locally with 59 passing tests.
+- **Mozilla AI any-llm:** [fixed HuggingFace and Watsonx streamed chunks each carrying a different id](https://github.com/mozilla-ai/any-llm/pull/1745), so one reply now arrives under one id per stream. Merged.
+- **claude-remotion-skill:** [added a delivery loudness standard for rendered videos](https://github.com/haidrrrry/claude-remotion-skill/pull/6), minus 14 LUFS and minus 1 dBTP. Merged.
 
 ### Background
 
