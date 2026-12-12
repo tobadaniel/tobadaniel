@@ -43,6 +43,7 @@ I build software: web apps, AI agents and data tools. I care about products that
 - **Mozilla Otari:** diagnosed and fixed an allow-list bug that rejected model picker catalog IDs (issue #3069); fix verified locally with 59 passing tests.
 - **Mozilla AI any-llm:** [fixed HuggingFace and Watsonx streamed chunks each carrying a different id](https://github.com/mozilla-ai/any-llm/pull/1745), so one reply now arrives under one id per stream. Merged.
 - **claude-remotion-skill:** [added a delivery loudness standard for rendered videos](https://github.com/haidrrrry/claude-remotion-skill/pull/6), minus 14 LUFS and minus 1 dBTP. Merged.
+- **wshobson/agents:** [added a shot-sheet-qc skill for motion design](https://github.com/wshobson/agents/pull/862), shot planning plus contact-sheet QC against the shot sheet. Merged.
 
 ### Background
 
