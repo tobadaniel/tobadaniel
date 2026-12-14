@@ -20,7 +20,7 @@ i build software: web apps, ai agents and data tools. i care about products that
 | **Security** | Security research: finding and reporting vulnerabilities in web applications and APIs |
 | **Data** | Data analysis, dashboards, reproducible research pipelines, Power BI, SPSS |
 | **Productivity** | Microsoft 365 / Office (Excel, Word, PowerPoint) |
-| **Web3** | Solidity (Foundry), NEAR, Nimiq, EVM tooling |
+| **Web3** | Solidity (Foundry), NEAR, EVM tooling |
 
 ---
 
