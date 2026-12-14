@@ -4,11 +4,11 @@
 
 **AI Software Engineer · Data Analyst · Motion Designer · Security Researcher · Open Source Contributor** · MSc Data and Information Science (in progress), University of Ibadan · Lagos, Nigeria
 
-I build software: web apps, AI agents and data tools. I care about products that are verified, not just demoed: live links, working demos and receipts.
+i build software: web apps, ai agents and data tools. i care about products that are verified, not just demoed: live links, working demos and receipts.
 
 ---
 
-### What I work with
+### what i work with
 
 | Area | Tools |
 | --- | --- |
@@ -22,40 +22,70 @@ I build software: web apps, AI agents and data tools. I care about products that
 | **Productivity** | Microsoft 365 / Office (Excel, Word, PowerPoint) |
 | **Web3** | Solidity (Foundry), NEAR, Nimiq, EVM tooling |
 
-### Featured work
+---
 
-| Project | What it does | Stack | Live |
-| --- | --- | --- | --- |
-| [Lingua](https://github.com/tobadaniel/Lingua) | A Hermes Agent plugin for language work, published in the Hermes Marketplace. | Python | [Hermes Marketplace](https://hermes-agent.nousresearch.com/marketplace/by/tobadaniel) |
-| [Pump Rider](https://github.com/tobadaniel/PUMP-RIDER) | A skill-based arcade game: one button, your timing, published odds. NEAR Hackathon 2026, Games track. | JavaScript |  |
-| [ProofPay](https://github.com/tobadaniel/ProofPay-) | AI-verified milestone payments for freelancers: funds release when the work is proven, not promised. PayPal AI Hackathon entry. | JavaScript | [proofpay-live.netlify.app](https://proofpay-live.netlify.app) |
-| [Greenlight](https://github.com/tobadaniel/Greenlight) | A quality gate for agent-written text: checks claims against sources before content ships. SERV Hackathon entry. | HTML/JavaScript | [greenlight-gate.netlify.app](https://greenlight-gate.netlify.app) |
-| [Earnest](https://github.com/tobadaniel/Earnest) | A Nimiq mini app for micro-jobs with sealed, verifiable payment receipts. Nimiq Mini Apps Competition entry. | TypeScript | [earnest-app2.netlify.app](https://earnest-app2.netlify.app) |
-| [NEAR, On The Evidence](https://github.com/tobadaniel/NEAR-Thesis) | A reproducible NEAR investment thesis dashboard with an HSP 029 issuance simulator. NEAR Hackathon 2026, Thesis track. | JavaScript | [near-thesis.netlify.app](https://near-thesis.netlify.app) |
+### defi and fintech
 
-### Motion design
+money that moves, verified.
 
-- [Toolkit demo](https://github.com/tobadaniel/tobadaniel/blob/main/media/toolkit-demo.mp4): a narrated motion piece built with Remotion, showing a consistent design system carried across a full video. More motion work is in progress.
+| Project | What it does | Live |
+| --- | --- | --- |
+| [ProofPay](https://github.com/tobadaniel/ProofPay-) | ai verified milestone payments for freelancers: funds release when the work is proven, not promised. paypal ai hackathon entry. | [proofpay-live.netlify.app](https://proofpay-live.netlify.app) |
+| [Earnest](https://github.com/tobadaniel/Earnest) | a nimiq mini app for micro-jobs with sealed, verifiable payment receipts. nimiq mini apps competition entry. | [earnest-app2.netlify.app](https://earnest-app2.netlify.app) |
+| [NEAR, On The Evidence](https://github.com/tobadaniel/NEAR-Thesis) | a reproducible near investment thesis dashboard with an hsp 029 issuance simulator. near hackathon 2026, thesis track. | [near-thesis.netlify.app](https://near-thesis.netlify.app) |
 
-### Open source
+### ai agents and quality gates
 
-- **Hermes Agent (Nous Research):** two plugins published in the Hermes Marketplace, Lingua and [Pinocchio](https://github.com/tobadaniel/Pinocchio), a plugin that catches agents making claims they cannot back.
-- **Mozilla Otari:** diagnosed and fixed an allow-list bug that rejected model picker catalog IDs (issue #3069); fix verified locally with 59 passing tests.
-- **Mozilla AI any-llm:** [fixed HuggingFace and Watsonx streamed chunks each carrying a different id](https://github.com/mozilla-ai/any-llm/pull/1745), so one reply now arrives under one id per stream. Merged.
-- **claude-remotion-skill:** [added a delivery loudness standard for rendered videos](https://github.com/haidrrrry/claude-remotion-skill/pull/6), minus 14 LUFS and minus 1 dBTP. Merged.
-- **wshobson/agents:** [added a shot-sheet-qc skill for motion design](https://github.com/wshobson/agents/pull/862), shot planning plus contact-sheet QC against the shot sheet. Merged.
+| Project | What it does | Live |
+| --- | --- | --- |
+| [Lingua](https://github.com/tobadaniel/Lingua) | a hermes agent plugin for language work, published in the hermes marketplace. | [hermes marketplace](https://hermes-agent.nousresearch.com/marketplace/by/tobadaniel) |
+| [Pinocchio](https://github.com/tobadaniel/Pinocchio) | a hermes plugin that catches agents making claims they cannot back. | |
+| [Greenlight](https://github.com/tobadaniel/Greenlight) | a quality gate for agent-written text: checks claims against sources before content ships. serv hackathon entry. | [greenlight-gate.netlify.app](https://greenlight-gate.netlify.app) |
 
-### Background
+### games
 
-- MSc Data and Information Science, University of Ibadan (2026 to 2027, in progress)
-- AI software engineering and data analysis; earlier work in tech support, AI data training and logistics operations
+| Project | What it does |
+| --- | --- |
+| [Pump Rider](https://github.com/tobadaniel/PUMP-RIDER) | a skill-based arcade game: one button, your timing, published odds. |
+| [Hubie](https://github.com/tobadaniel/hubie-streamer) | an ai streamer for housebets: cloned-voice commentary, stake/action/result bursts. housebets entry. |
 
-### GitHub stats
+### security and verification
+
+| Project | What it does | Live |
+| --- | --- | --- |
+| Detox | a wallet address verifier: re-verifies an address before you send, flags clipboard hijacking and address poisoning, plus a compromised-wallet drainer list. | [detox-verify.netlify.app](https://detox-verify.netlify.app) |
+| Metric Scout / MetricGuard | a smart-contract metric guard (17/17 foundry tests) with a live scout dashboard. | [metric-scout.netlify.app](https://metric-scout.netlify.app) |
+| Bug bounty | 7 reports filed on bull, 3 on inverse/mantis, 5 low drafts on granite/immunefi. stack first, double checked. | |
+
+### motion design
+
+- narrated remotion demo videos with a consistent design system: [toolkit demo](https://github.com/tobadaniel/tobadaniel/blob/main/media/toolkit-demo.mp4).
+- raenest explainer, client work for the superteam earn bounty, and a behance portfolio with 7 projects: [behance.net/oluwatoba](https://www.behance.net/oluwatoba).
+- motion work lives mostly off github, so this section links out instead of pretending the repos hold it.
+
+### open source contributions
+
+merged work, not forks.
+
+- **mozilla-ai/any-llm:** fixed huggingface and watsonx streamed chunks each carrying a different id, so one reply now arrives under one id per stream. [pr #1745](https://github.com/mozilla-ai/any-llm/pull/1745), merged.
+- **haidrrrry/claude-remotion-skill:** added a delivery loudness standard for rendered videos, minus 14 lufs and minus 1 dbtp. [pr #6](https://github.com/haidrrrry/claude-remotion-skill/pull/6), merged.
+- **wshobson/agents:** added a shot-sheet-qc skill for motion design, shot planning plus contact-sheet qc against the shot sheet. [pr #862](https://github.com/wshobson/agents/pull/862), merged.
+- **mozilla-ai/otari:** diagnosed and fixed an allow-list bug that rejected model picker catalog ids (issue #3069); fix verified locally with 59 passing tests. separate pr #3802 open.
+- in flight: vitejs/vite pr #24393, encode/httpx pr #3924, remotion #13970, remocn #415, popoverai #26.
+
+---
+
+### background
+
+- msc data and information science, university of ibadan (2026 to 2027, in progress)
+- ai software engineering and data analysis; earlier work in tech support, ai data training and logistics operations
+
+### github stats
 
 ![Oluwatoba's GitHub stats](https://github-readme-stats.vercel.app/api?username=tobadaniel&show_icons=true)
 ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tobadaniel&layout=compact)
 
-### Get in touch
+### get in touch
 
-- Email: officialtobadaniel@gmail.com
-- X: [@tobadaniel_](https://x.com/tobadaniel_)
+- email: officialtobadaniel@gmail.com
+- x: [@tobadaniel_](https://x.com/tobadaniel_)
