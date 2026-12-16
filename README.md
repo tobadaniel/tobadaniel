@@ -51,7 +51,7 @@ money that moves, verified.
 | Project | What it does | Live |
 | --- | --- | --- |
 | [ProofPay](https://github.com/tobadaniel/ProofPay-) | ai verified milestone payments for freelancers: funds release when the work is proven, not promised. paypal ai hackathon entry. | [proofpay-live.netlify.app](https://proofpay-live.netlify.app) |
-| [Earnest](https://github.com/tobadaniel/Earnest) | a nimiq mini app for micro-jobs with sealed, verifiable payment receipts. nimiq mini apps competition entry. | [earnest-app2.netlify.app](https://earnest-app2.netlify.app) |
+| [Earnest](https://github.com/tobadaniel/Earnest) | a micro jobs app with sealed, verifiable payment receipts. | [earnest-app2.netlify.app](https://earnest-app2.netlify.app) |
 | [NEAR, On The Evidence](https://github.com/tobadaniel/NEAR-Thesis) | a reproducible near investment thesis dashboard with an hsp 029 issuance simulator. near hackathon 2026, thesis track. | [near-thesis.netlify.app](https://near-thesis.netlify.app) |
 ### motion design
 
