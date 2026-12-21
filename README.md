@@ -64,6 +64,7 @@ merged work, not forks.
 - **mozilla-ai/any-llm:** fixed huggingface and watsonx streamed chunks each carrying a different id, so one reply now arrives under one id per stream. [pr #1745](https://github.com/mozilla-ai/any-llm/pull/1745), merged.
 - **haidrrrry/claude-remotion-skill:** added a delivery loudness standard for rendered videos, minus 14 lufs and minus 1 dbtp. [pr #6](https://github.com/haidrrrry/claude-remotion-skill/pull/6), merged.
 - **wshobson/agents:** added a shot-sheet-qc skill for motion design, shot planning plus contact-sheet qc against the shot sheet. [pr #862](https://github.com/wshobson/agents/pull/862), merged.
+- **amanbind898/cutweft-remotion:** added a measured delivery audio check to the frame qa skill, so a silent or missing audio track now fails the render instead of passing. [pr #2](https://github.com/amanbind898/cutweft-remotion/pull/2), merged.
 - **mozilla-ai/otari:** diagnosed and fixed an allow-list bug that rejected model picker catalog ids (issue #3069); fix verified locally with 59 passing tests. separate pr #3802 open.
 - in flight: vitejs/vite pr #24393, encode/httpx pr #3924, remotion #13970, remocn #415, popoverai #26.
 
