@@ -65,7 +65,7 @@ merged work, not forks.
 - **haidrrrry/claude-remotion-skill:** added a delivery loudness standard for rendered videos, minus 14 lufs and minus 1 dbtp. [pr #6](https://github.com/haidrrrry/claude-remotion-skill/pull/6), merged.
 - **wshobson/agents:** added a shot-sheet-qc skill for motion design, shot planning plus contact-sheet qc against the shot sheet. [pr #862](https://github.com/wshobson/agents/pull/862), merged.
 - **amanbind898/cutweft-remotion:** added a measured delivery audio check to the frame qa skill, so a silent or missing audio track now fails the render instead of passing. [pr #2](https://github.com/amanbind898/cutweft-remotion/pull/2), merged.
-- **mozilla-ai/otari:** diagnosed and fixed an allow-list bug that rejected model picker catalog ids (issue #3069); fix verified locally with 59 passing tests. separate pr #3802 open.
+- **mozilla-ai/otari:** added date and message id headers to outgoing mail, so messages stop tripping spamassassin on missing headers. [pr #3802](https://github.com/mozilla-ai/otari/pull/3802), merged.
 - in flight: vitejs/vite pr #24393, encode/httpx pr #3924, remotion #13970, remocn #415, popoverai #26.
 
 ---
