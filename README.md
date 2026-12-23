@@ -30,7 +30,7 @@ i build software: web apps, ai agents and data tools. i care about products that
 | --- | --- | --- |
 | [Lingua](https://github.com/tobadaniel/Lingua) | a hermes agent plugin for language work, published in the hermes marketplace. | [hermes marketplace](https://hermes-agent.nousresearch.com/marketplace/by/tobadaniel) |
 | [Pinocchio](https://github.com/tobadaniel/Pinocchio) | a hermes plugin that catches agents making claims they cannot back. | |
-| [Greenlight](https://github.com/tobadaniel/Greenlight) | a quality gate for agent-written text: checks claims against sources before content ships. serv hackathon entry. | [greenlight-gate.netlify.app](https://greenlight-gate.netlify.app) |
+| [Greenlight](https://github.com/tobadaniel/Greenlight) | a quality gate for agent-written text: checks claims against sources before content ships. | [greenlight-gate.netlify.app](https://greenlight-gate.netlify.app) |
 ### security and verification
 
 | Project | What it does | Live |
@@ -43,19 +43,19 @@ i build software: web apps, ai agents and data tools. i care about products that
 | Project | What it does |
 | --- | --- |
 | [Pump Rider](https://github.com/tobadaniel/PUMP-RIDER) | a skill-based arcade game: one button, your timing, published odds. |
-| [Hubie](https://github.com/tobadaniel/hubie-streamer) | an ai streamer for housebets: cloned-voice commentary, stake/action/result bursts. housebets entry. |
+| [Hubie](https://github.com/tobadaniel/hubie-streamer) | an ai streamer for housebets: cloned-voice commentary, stake/action/result bursts. |
 ### defi and fintech
 
 money that moves, verified.
 
 | Project | What it does | Live |
 | --- | --- | --- |
-| [ProofPay](https://github.com/tobadaniel/ProofPay-) | ai verified milestone payments for freelancers: funds release when the work is proven, not promised. paypal ai hackathon entry. | [proofpay-live.netlify.app](https://proofpay-live.netlify.app) |
-| [NEAR, On The Evidence](https://github.com/tobadaniel/NEAR-Thesis) | a reproducible near investment thesis dashboard with an hsp 029 issuance simulator. near hackathon 2026, thesis track. | [near-thesis.netlify.app](https://near-thesis.netlify.app) |
+| [ProofPay](https://github.com/tobadaniel/ProofPay-) | ai verified milestone payments for freelancers: funds release when the work is proven, not promised. | [proofpay-live.netlify.app](https://proofpay-live.netlify.app) |
+| [NEAR, On The Evidence](https://github.com/tobadaniel/NEAR-Thesis) | a reproducible near investment thesis dashboard with an hsp 029 issuance simulator. | [near-thesis.netlify.app](https://near-thesis.netlify.app) |
 ### motion design
 
 - narrated remotion demo videos with a consistent design system: [toolkit demo](https://github.com/tobadaniel/tobadaniel/blob/main/media/toolkit-demo.mp4).
-- raenest explainer, client work for the superteam earn bounty, and a behance portfolio with 7 projects: [behance.net/oluwatoba](https://www.behance.net/oluwatoba).
+- raenest explainer, client work, and a behance portfolio with 7 projects: [behance.net/oluwatoba](https://www.behance.net/oluwatoba).
 - motion work lives mostly off github, so this section links out instead of pretending the repos hold it.
 ### open source contributions
 
