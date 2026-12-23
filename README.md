@@ -30,7 +30,7 @@ i build software: web apps, ai agents and data tools. i care about products that
 | --- | --- | --- |
 | [Lingua](https://github.com/tobadaniel/Lingua) | a hermes agent plugin for language work, published in the hermes marketplace. | [hermes marketplace](https://hermes-agent.nousresearch.com/marketplace/by/tobadaniel) |
 | [Pinocchio](https://github.com/tobadaniel/Pinocchio) | a hermes plugin that catches agents making claims they cannot back. | |
-| [Greenlight](https://github.com/tobadaniel/Greenlight) | a quality gate for agent-written text: checks claims against sources before content ships. | [greenlight-gate.netlify.app](https://greenlight-gate.netlify.app) |
+| [Greenlight](https://github.com/tobadaniel/Greenlight) | a quality gate for agent-written text: checks claims against sources before content ships. serv hackathon entry. | [greenlight-gate.netlify.app](https://greenlight-gate.netlify.app) |
 ### security and verification
 
 | Project | What it does | Live |
